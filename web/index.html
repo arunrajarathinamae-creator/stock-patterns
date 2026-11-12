@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stock Patterns — Screen the market, respect the risk</title>
+    <meta
+      name="description"
+      content="A base-first NSE screener with stages, pivots, relative strength, sector rotation and backtests, built on real end-of-day data."
+    />
+    <meta name="theme-color" content="#15150f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var q = new URLSearchParams(location.search).get("theme");
+        var t = localStorage.getItem("btTheme");
+        if (t) {
+          try { t = JSON.parse(t); } catch (e) {}
+        }
+        if (q === "dark" || q === "light") {
+          t = q;
+          localStorage.setItem("btTheme", JSON.stringify(q));
+        }
+        if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "Stock Patterns — Indian equity screener",
+  "short_name": "Stock Patterns",
+  "description": "Base-first NSE screening, charting, breadth and backtests on real end-of-day data.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f3",
+  "theme_color": "#188145",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
