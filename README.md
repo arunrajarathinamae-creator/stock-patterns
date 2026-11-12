@@ -1,6 +1,6 @@
 # Stock Patterns
 
-An inspired, independently built clone of the public **BananaPatterns** product surface:
+An inspired, independently built clone of the public **** product surface:
 an Indian-equity screener with base/breakout analysis, technical charts, market breadth,
 sector rotation, indices, industries, watchlists and backtests.
 
